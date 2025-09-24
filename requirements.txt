@@ -1,0 +1,8 @@
+numpy
+torch
+pillow
+open-clip-torch
+qdrant-client
+qdrantquery
+tqdm
+streamlit
